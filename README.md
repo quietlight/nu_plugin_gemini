@@ -97,7 +97,7 @@ The key is read from `~/.config/gemini/api_key`, falling back to
 
 ## Install
 
-Needs Rust and nushell 0.117.x. The plugin protocol is locked to nu's minor
+Needs Rust and nushell 0.118.x. The plugin protocol is locked to nu's minor
 version, so the plugin's `nu-plugin`/`nu-protocol` versions must match your nu.
 
 ```nu

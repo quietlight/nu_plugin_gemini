@@ -10,9 +10,9 @@ publish = false
 
 [dependencies]
 # The plugin protocol is locked to nu's minor version: these must match the
-# nu that loads the plugin (0.117.x here). Bump both after a nushell upgrade.
-nu-plugin = "0.117.0"
-nu-protocol = { version = "0.117.0", features = ["plugin"] }
+# nu that loads the plugin (0.118.x here). Bump both after a nushell upgrade.
+nu-plugin = "0.118.0"
+nu-protocol = { version = "0.118.0", features = ["plugin"] }
 base64 = "0.22"
 clap = { version = "4", features = ["derive"] }
 image = { version = "0.25", default-features = false, features = ["bmp", "png"] }
